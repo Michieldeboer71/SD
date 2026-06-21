@@ -10,4 +10,4 @@ cd SD
 
 ls
 
-cd python3 SD.py
+python3 SD.py
